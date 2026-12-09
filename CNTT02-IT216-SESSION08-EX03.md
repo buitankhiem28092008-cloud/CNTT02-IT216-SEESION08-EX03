@@ -1,5 +1,5 @@
 # Sửa bảng điều phối buồng phòng và nối hai hộp xác nhận
-**link:https:https://www.figma.com/design/Jps9uxVimrF89QjnLfrdOH/IT103-BTVN---File-mau-S04-S08--Copy-?node-id=9005-35&t=e3El9ccrhfU7WBDR-1**
+**link:https://www.figma.com/design/Jps9uxVimrF89QjnLfrdOH/IT103-BTVN---File-mau-S04-S08--Copy-?node-id=9005-35&t=e3El9ccrhfU7WBDR-1**
 ## trả lời câu hỏi 
 ### Câu 1 (Phòng 402)
 * **Phụ thu nhận phòng sớm:** 450.000đ (30% của 1.500.000đ vì đến 09:00 trước 12:00)
